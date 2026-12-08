@@ -1,9 +1,9 @@
 # AI handoff
 
-2026-12-08: Created an independent Python pre-release with limited offline GTFS checks, service-day time parsing, CSV-to-JSON, CLI, synthetic tests, CI and English/Japanese/Korean documentation. No private project source, history or data was copied. Existing repositories were inspected read-only. No GitHub repository, release or PyPI package was created.
+2026-12-08: Preserved the existing independent local history and connected the user-created public GitHub remote. GitHub reported no branches before work. No push or release was made. Existing private repositories remain unchanged.
 
-Validation: local unittest, install and security checks are recorded in the delivery report. CI on hosted Windows/macOS/Linux is configured but has not run. The validator is intentionally incomplete and can report false positives for non-conventional GTFS.
+Added offline ODPT JSON array parsing and minimal station normalization, GTFS service-date calculation, synthetic tests, an example, contributing and security guidance, and a changelog. Python 3.12: six unittest cases passed; package wheel built and installed into an isolated target. CI across platforms remains unrun. The earlier install failure was resolved by allowing the build tool download.
 
-Next: review license ownership, package-name availability, security and usefulness; confirm a real user need; obtain approval before creating a public GitHub repository or pushing. ODPT, JSON-to-CSV, normalization, service calendars, reference checks and full GTFS-JP validation are not implemented.
+Limits: GTFS validation covers only a subset and may report false positives; API networking, full GTFS-JP semantics, timetable search and referential validation are not implemented. External dataset licenses, real feeds, package-name availability, and cross-platform execution remain unverified.
 
-Local verification: Python 3.12 unittest 4/4 passed. Package installation is NOT verified: Python 3.12 lacks setuptools and restricted network prevented downloading the build dependency. Python 3.9's old setuptools generated an invalid UNKNOWN package, not a successful install. CI has not run. A basic pattern scan of tracked content found no apparent credentials, email addresses or local paths before the initial commit; this is not a comprehensive secret or license audit. Check commit metadata and all files again before publication.
+Before publication: independently review all commit contents and metadata, credentials and data rights, confirm author attribution, obtain explicit push approval, and recheck remote state. Never publish private project data or history.

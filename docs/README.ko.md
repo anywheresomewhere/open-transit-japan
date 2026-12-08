@@ -9,3 +9,5 @@ Python 3.10 이상에서 체크아웃 후 `python -m pip install .`로 설치합
 - `open-transit-japan csv-to-json input.csv output.json` (출력 파일 덮어쓰기)
 
 검사 종료 코드는 문제 없음 0, 문제 발견 1, 입력 오류 2입니다. 문제가 없어도 전체 사양 준수는 보장되지 않습니다. 큰 입력은 많은 자원을 사용할 수 있으므로 신뢰할 수 있는 데이터만 처리하세요. 데이터 이용 조건은 각 제공자에게 확인하세요. 자세한 내용은 [영문 README](../README.md)를 참고하세요.
+
+ODPT JSON (offline): `open_transit_japan.odpt.read_odpt`, `normalize_odpt_station`; GTFS calendar: `open_transit_japan.calendar.service_runs`.

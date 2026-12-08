@@ -9,3 +9,5 @@ Python 3.10 以上でチェックアウトから `python -m pip install .` を�
 - `open-transit-japan csv-to-json input.csv output.json`（出力先を上書き）
 
 検査の終了コードは問題なし 0、問題あり 1、入力エラー 2 です。検査に問題がなくても仕様への完全準拠は保証されません。大きな入力は多くの資源を消費するため、信頼できるデータのみ使用してください。データの利用条件は各提供元に確認してください。詳細は [英語 README](../README.md) を参照してください。
+
+ODPT JSON (offline): `open_transit_japan.odpt.read_odpt`, `normalize_odpt_station`; GTFS calendar: `open_transit_japan.calendar.service_runs`.
