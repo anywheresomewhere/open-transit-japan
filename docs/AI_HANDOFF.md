@@ -1,9 +1,7 @@
 # AI handoff
 
-2026-12-08: Preserved the existing independent local history and connected the user-created public GitHub remote. GitHub reported no branches before work. No push or release was made. Existing private repositories remain unchanged.
+2026-12-08: Prepared v0.1.0-alpha locally. Disabled the incomplete GTFS validator because valid GTFS can trigger false errors; removed its CLI and API. Added restrictive data ignores and updated the English, Japanese and Korean documentation. Examples and tests contain invented records only. No source feeds, API responses or secrets are intentionally distributed.
 
-Added offline ODPT JSON array parsing and minimal station normalization, GTFS service-date calculation, synthetic tests, an example, contributing and security guidance, and a changelog. Python 3.12: six unittest cases passed; package wheel built and installed into an isolated target. CI across platforms remains unrun. The earlier install failure was resolved by allowing the build tool download.
+The previous six tests passed before this change. After the change, six tests passed on Python 3.12; both synthetic examples ran and the alpha wheel built successfully. Pattern-based checks and the external preparation report do not replace independent security or license review. Public GitHub repository was empty when checked. Push and release require the user's final approval; neither has occurred.
 
-Limits: GTFS validation covers only a subset and may report false positives; API networking, full GTFS-JP semantics, timetable search and referential validation are not implemented. External dataset licenses, real feeds, package-name availability, and cross-platform execution remain unverified.
-
-Before publication: independently review all commit contents and metadata, credentials and data rights, confirm author attribution, obtain explicit push approval, and recheck remote state. Never publish private project data or history.
+Before push: recheck remote state and review all reachable history, data rights and author attribution. Alpha intentionally excludes ODPT API access, full GTFS-JP support, timetable search and comprehensive validation. CI across operating systems remains unverified.
